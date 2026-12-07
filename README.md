@@ -3,6 +3,7 @@
 Projeto do **Bootcamp Educadados** (Power BI), desenvolvido em **squad de 4 pessoas**. Os dados são fictícios, fornecidos pelo bootcamp, e os números do relatório se referem a setembro/2026.
 
 **Ferramentas:** Power BI, DAX, Power Query, Excel
+
 **Status:** Fases 1 e 2 concluídas; as demais fases (3 a 5) estão em andamento.
 
 ## O problema
